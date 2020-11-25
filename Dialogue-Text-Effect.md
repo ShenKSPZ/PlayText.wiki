@@ -25,7 +25,7 @@
 
 `<w>Wait 0.5s`
 
-`<w="Seconds"> Wait some time`
+`<w="Seconds">Wait some time`
 
 `<wi>Wait for player input. The input means PlayText receive going to the next dialogue event. `
 
@@ -70,7 +70,7 @@
 
 `<w>等待0.5秒`
 
-`<w="等待时间"> 等待一段时间`
+`<w="等待时间">等待一段时间`
 
 `<wi>等待玩家按键`
 
