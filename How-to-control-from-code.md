@@ -109,4 +109,4 @@ EventCenter.GetInstance().EventTriggered("PlayText.OptionSelect", [Index]);
 ```C#
 EventCenter.GetInstance().EventTriggered("PlayText.OptionHover", [Index]);
 ```
-`[Index]:int` 是你想要选中的选项的序号. 选择意思是，直接选择某一个选项
+`[Index]:int` 是你想要选中的选项的序号。选中的意思是，将某一个选项高亮。
