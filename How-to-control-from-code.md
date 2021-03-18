@@ -3,13 +3,13 @@ First, add using at the front of your code:<br>
 ```C#
 using PlayTextSupport;
 ```
-### Playing dialogue:<br>
+### Playing dialogue graph file:<br>
 ```C#
 EventCenter.GetInstance().EventTriggered("PlayText.Play", [Graph]);
 ```
 `[Graph]:DialogueGraph` means which dialogue graph you want to play. <br>
 
-### Going to next dialogue:<br>
+### Going to next node of current graph:<br>
 ```C#
 EventCenter.GetInstance().EventTriggered("PlayText.Play", [Graph]);
 ```
